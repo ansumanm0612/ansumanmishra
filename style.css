@@ -154,7 +154,6 @@ li {
 
 .footer-links {
   display: flex;
-  flex-wrap: wrap;
   gap: 1.1rem;
 }
 
@@ -166,6 +165,40 @@ li {
 .footer-links a:hover {
   color: var(--text);
   text-decoration: underline;
+}
+
+.intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.intro-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.intro-photo {
+  flex-shrink: 0;
+  width: 180px;
+}
+
+.intro-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+@media (max-width: 580px) {
+  .intro {
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .intro-photo {
+    width: 170px;
+  }
 }
 
 @media (max-width: 540px) {
