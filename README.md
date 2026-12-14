@@ -1,20 +1,12 @@
 # Ansuman Mishra — Academic Website
 
-A responsive, static academic website built with HTML, CSS and vanilla JavaScript.
+A minimalist, responsive static academic website built with plain HTML and CSS (`style.css`).
 
 ## Pages
-- Home: introduction and guide to the site
-- About me: academic background and interests
-- Research & Projects: presentations, posters and research experience
-
-## Site search
-The magnifying-glass control in the top navigation opens a local search across the pages and the listed research activities.
+- `index.html` — Home: introduction and overview of the site
+- `about-me.html` — About: background, education, and research interests
+- `research.html` — Research: conference presentations, posters, and research experience
+- `contact.html` — Contact: email, LinkedIn, and GitHub links
 
 ## Publish with GitHub Pages
 In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select **main** and **/(root)**, then save.
-
-The project repository URL is:
-https://github.com/ansumanm0612/ansumanmishra
-
-After GitHub Pages is enabled, the expected site URL is:
-https://ansumanm0612.github.io/ansumanmishra/
