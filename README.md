@@ -1,6 +1,6 @@
 # Ansuman Mishra — Academic Website
 
-A minimalist, responsive static academic website built with plain HTML and CSS (`style.css`).
+An academic website.
 
 ## Pages
 - `index.html` — Home: introduction and overview of the site
