@@ -8,5 +8,3 @@ An academic website.
 - `research.html` — Research: conference presentations, posters, and research experience
 - `contact.html` — Contact: email, LinkedIn, and GitHub links
 
-## Publish with GitHub Pages
-In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select **main** and **/(root)**, then save.
