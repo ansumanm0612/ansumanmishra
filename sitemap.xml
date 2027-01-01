@@ -1,7 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ansumanm0612.github.io/ansumanmishra/</loc></url>
-  <url><loc>https://ansumanm0612.github.io/ansumanmishra/about-me.html</loc></url>
-  <url><loc>https://ansumanm0612.github.io/ansumanmishra/research.html</loc></url>
-  <url><loc>https://ansumanm0612.github.io/ansumanmishra/contact.html</loc></url>
+  <url>
+    <loc>https://ansumanm0612.github.io/</loc>
+  </url>
+  <url>
+    <loc>https://ansumanm0612.github.io/about-me.html</loc>
+  </url>
+  <url>
+    <loc>https://ansumanm0612.github.io/research.html</loc>
+  </url>
+  <url>
+    <loc>https://ansumanm0612.github.io/contact.html</loc>
+  </url>
 </urlset>
